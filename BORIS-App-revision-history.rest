@@ -2,3 +2,4 @@
 
 Release of BORIS for mobile devices: BORIS App v. 0.1
 
+The BORIS project format is compatible with BORIS for Desktop. The user can download the project file containing the ethogram from BORIS or another site and start coding live observations.
