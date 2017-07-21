@@ -2,6 +2,9 @@
 
 * fixed crashes in the download project function
 
+**2017-05-18 v. 0.2** 
+
+
 **2017-03-28 v. 0.1**
 
 Release of BORIS for mobile devices: BORIS App v. 0.1
