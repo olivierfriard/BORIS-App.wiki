@@ -2,8 +2,10 @@
 
 * fixed crashes in the download project function
 
+
 **2017-05-18 v. 0.2** 
 
+* Add an update function to update the App from github repository
 
 **2017-03-28 v. 0.1**
 
