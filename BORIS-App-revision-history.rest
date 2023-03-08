@@ -2,6 +2,8 @@
 
 * added clock to observation
 
+* add the storage path to the Project chooser
+
 
 **2023-03-08 v. 0.4**
 
